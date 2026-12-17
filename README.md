@@ -8,7 +8,7 @@ Today I lead a team of program managers and own a product delivery portfolio whe
 
 ## Where AI made the difference
 
-- **About 160 hours a week returned to a PMO.** I moved a PMO to AI-native work. AI agents save 16 program managers about 10 hours a week each, and a person reviews every draft.
+- **About 160 hours a week returned to a PMO.** I moved a PMO to AI-native work. AI agents save 16 program managers about 10 hours a week each, risk review and entry dropped from 60 minutes to 6, and a person reviews every draft. [Read the case study](https://github.com/Ashaki509/ai-native-pmo).
 - **AI built into the portfolio.** I put AI into portfolio reporting, risk identification, and intake, with guardrails and human review, and led AI adoption across teams.
 
 ## Portfolio, program, and product results
