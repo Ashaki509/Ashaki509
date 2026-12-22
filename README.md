@@ -49,10 +49,6 @@ Today I lead a team of program managers and own a product delivery portfolio whe
 
 PfMP · PgMP · PMP · AI Security Foundation (A/AISF) · Cornell University Certificate in Technical Product Management · Certified Six Sigma Black Belt · Certified ScrumMaster
 
-## Beyond the day job
-
-Founder of [Project Management Training Academy](https://pmtrainingacademy.org/), which helps women move into project management through live training and hands-on nonprofit projects. I also built a nonprofit's first PMO from zero, recruiting and developing a PMO manager and five volunteer project managers.
-
 ## Let's talk
 
 I welcome conversations with leaders who are building AI into how their programs, portfolios, and products get delivered.
