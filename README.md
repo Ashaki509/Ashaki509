@@ -49,6 +49,10 @@ Today I lead a team of program managers and own a product delivery portfolio whe
 
 PfMP · PgMP · PMP · AI Security Foundation (A/AISF) · Cornell University Certificate in Technical Product Management · Certified Six Sigma Black Belt · Certified ScrumMaster
 
+## Volunteer work
+
+I built a nonprofit's first PMO from zero, recruiting and developing a PMO manager and five volunteer project managers.
+
 ## Let's talk
 
 I welcome conversations with leaders who are building AI into how their programs, portfolios, and products get delivered.
